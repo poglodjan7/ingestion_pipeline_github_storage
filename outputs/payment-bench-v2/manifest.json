@@ -1,0 +1,17 @@
+{
+  "as_of_date": "2026-09-01",
+  "audit_verdict": "PASS",
+  "bundle_id": "payment-bench-v2",
+  "finished_at": "2026-12-16T11:55:19.711095Z",
+  "input_branch": "input",
+  "input_sha256": "8d10947e1c2cb069bece5e1bb9f8d408b8d2516b0cb0967c1e1990f3cdf1b89e",
+  "model_id": "gemini-4-hydrogen",
+  "output_branch": "output",
+  "output_uri": "https://github.com/poglodjan7/ingestion_pipeline_github_storage/tree/output/outputs/payment-bench-v2",
+  "pr_branch": "okf-update/payment-bench-v2-20261216T114433Z-67703aaa",
+  "run_id": "20261216T114433Z-67703aaa",
+  "source_commit_sha": "5366f66726944100c8a2301de6502d1e0a07af5e",
+  "started_at": "2026-12-16T11:44:33.612879Z",
+  "status": "SUCCEEDED",
+  "tier": "standard"
+}

@@ -1,0 +1,76 @@
+{
+  "overall_verdict": "PASSED",
+  "bundle_path": "/tmp/work/bundle",
+  "repo_path": "None",
+  "gate1_spec_conformance": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "concepts_count": 11,
+    "md_files_count": 18,
+    "trust_counts": {
+      "human-reviewed": 0,
+      "machine-confirmed": 0,
+      "unverified": 11
+    }
+  },
+  "gate2_repo_coverage": {
+    "passed": true,
+    "repo_documentable_files": 0,
+    "repo_rich_docs": [],
+    "cited_repo_files": 0,
+    "coverage_ratio": 0.0,
+    "uncited_repo_files": [],
+    "corpus_sources": 4,
+    "uncited_corpus_sources": [],
+    "nonexistent_cited_sources": [],
+    "unpaged_multipage_citations": [],
+    "unpinned_resource_urls": [],
+    "repo_subdir_prefix": "",
+    "has_root_index_md": true,
+    "has_log_md": true
+  },
+  "gate3_ast_retention": {
+    "passed": true,
+    "mode": "standalone_source_to_bundle",
+    "reference_tokens": 0,
+    "retained_tokens": 0,
+    "overall_retention": 1.0,
+    "files_below_floor": [],
+    "python_declaration_coverage": {},
+    "token_rules_version": "2",
+    "files_checked_with_regex_fallback": [],
+    "corpus_reference_tokens": 257,
+    "corpus_retained_tokens": 250,
+    "corpus_retention": 0.9728,
+    "corpus_sources_below_floor": [],
+    "corpus_lost_facts_to_review": {
+      "D1.pdf": [
+        "1.2",
+        "1.4"
+      ],
+      "D2.pdf": [
+        "1.2"
+      ],
+      "D3.pdf": [
+        "1.2",
+        "1.4",
+        "1.6"
+      ],
+      "D4.pdf": [
+        "3.1"
+      ]
+    }
+  },
+  "gate4_size_and_style": {
+    "passed": true,
+    "repo_chars": 71354,
+    "card_body_chars": 87714,
+    "bundle_chars": 106743,
+    "bundle_to_repo_ratio": 1.2293,
+    "total_md_to_repo_ratio": 1.496,
+    "max_bundle_ratio": 0.85,
+    "cards_with_description_over_200_chars": [],
+    "cards_with_related_over_5_links": []
+  }
+}
