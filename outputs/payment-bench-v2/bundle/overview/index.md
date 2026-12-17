@@ -1,3 +1,3 @@
 # overview
 
-* [Overview: Northbridge Bank Outgoing Cross-Border Payment Processing](/overview/payment_processing_overview.md) - End-to-end overview of Northbridge Bank outgoing cross-border payment processing, controlled documents, phases, loops, and amendments as of 2026-09-01.
+* [Northbridge Bank Outgoing Cross-Border Payment Process Overview](/overview/payment_process_overview.md) - Overview of Northbridge Bank's outgoing cross-border payment processing, exception repair, controlled documents, and effective amendments as of 2026-09-01.
