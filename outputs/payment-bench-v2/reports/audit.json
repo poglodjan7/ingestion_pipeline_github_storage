@@ -1,0 +1,23 @@
+{
+  "audit_verdict": "PASS",
+  "audit_cards_sampled": 11,
+  "audited_cards": [
+    "overview/payment_processing_overview.md",
+    "architecture/payment_process_flow.md",
+    "phases/intake_and_validation.md",
+    "phases/compliance.md",
+    "phases/repair_and_escalation.md",
+    "phases/execution_and_post_processing.md",
+    "reference/conflicts_and_discrepancies.md",
+    "reference/controls_and_amendments.md",
+    "reference/error_codes.md",
+    "reference/glossary.md",
+    "roles/roles_systems_raci.md"
+  ],
+  "claims_audited": 1067,
+  "audit_accuracy_pct": 100.0,
+  "audit_unsupported_pct": 0.0,
+  "audit_uncited_pct": 0.75,
+  "random_seed": null,
+  "notes": "Full census of all 11 concept cards under standard tier (<= 12 cards) as of 2026-09-01. 1,059 CORRECT, 8 UNCITED (cross-document conflict/note references where the cited page is missing from the card's frontmatter sources list: d2-p2 in phases/repair_and_escalation.md; d1-p7, d1-p11, d1-p12, d3-p3, d3-p4, d3-p6, d3-p8 in reference/controls_and_amendments.md), 0 INCORRECT, 0 UNSUPPORTED. All Circular 2026-07 effective dates (2026-07-01 in force; 2027-01-01 future) and all 10 cross-document/diagram conflicts are accurately handled."
+}
