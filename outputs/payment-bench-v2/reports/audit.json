@@ -2,22 +2,22 @@
   "audit_verdict": "PASS",
   "audit_cards_sampled": 11,
   "audited_cards": [
-    "overview/payment_processing_overview.md",
-    "architecture/payment_process_flow.md",
-    "phases/intake_and_validation.md",
-    "phases/compliance.md",
-    "phases/repair_and_escalation.md",
-    "phases/execution_and_post_processing.md",
-    "reference/conflicts_and_discrepancies.md",
+    "overview/payment_process_overview.md",
+    "architecture/payment_lifecycle_flow.md",
+    "procedures/intake_and_validation.md",
+    "procedures/compliance_screening.md",
+    "procedures/repair_and_escalation.md",
+    "procedures/execution_and_post_processing.md",
+    "reference/roles_systems_raci.md",
     "reference/controls_and_amendments.md",
     "reference/error_codes.md",
     "reference/glossary.md",
-    "roles/roles_systems_raci.md"
+    "reference/conflicts_and_discrepancies.md"
   ],
-  "claims_audited": 1067,
-  "audit_accuracy_pct": 100.0,
+  "claims_audited": 1037,
+  "audit_accuracy_pct": 99.71,
   "audit_unsupported_pct": 0.0,
-  "audit_uncited_pct": 0.75,
+  "audit_uncited_pct": 1.83,
   "random_seed": null,
-  "notes": "Full census of all 11 concept cards under standard tier (<= 12 cards) as of 2026-09-01. 1,059 CORRECT, 8 UNCITED (cross-document conflict/note references where the cited page is missing from the card's frontmatter sources list: d2-p2 in phases/repair_and_escalation.md; d1-p7, d1-p11, d1-p12, d3-p3, d3-p4, d3-p6, d3-p8 in reference/controls_and_amendments.md), 0 INCORRECT, 0 UNSUPPORTED. All Circular 2026-07 effective dates (2026-07-01 in force; 2027-01-01 future) and all 10 cross-document/diagram conflicts are accurately handled."
+  "notes": "Full census of all 11 concept cards (<= 12 cards for standard tier; random_seed: null) evaluated as of 2026-09-01. Accuracy 99.71% (1034/1037), UNSUPPORTED 0.0% (0/1037), UNCITED 1.83% (19/1037), 0 INCORRECT on overview/architecture cards. Three minor INCORRECT claims on Playbook/Reference cards: (1) procedures/compliance_screening.md cites [^d1-p9] instead of D1.pdf#page=3 for the Manual RACI table entry on Compliance Release Decision; (2) reference/roles_systems_raci.md lists Compliance Officer as Accountable for Compliance Release Decision (D1.pdf#page=3) without noting the conflicting rule in D3.pdf#page=8 (Payments Operations Lead); (3) reference/conflicts_and_discrepancies.md claims completeness for all cross-document contradictions across D1-D3 but omits the Compliance Release Decision accountability conflict (which is surfaced in procedures/compliance_screening.md Section 6). 19 UNCITED claims are mainly internal system names from D1.pdf#page=2-3, phase step lists from D1.pdf#page=3, Payment Activity Report from D1.pdf#page=14, PX-101-PX-605 range from D2.pdf#page=4-8, and PX-402 1 hour SLA from D2.pdf#page=6 missing from the respective cards' sources frontmatter. All Circular 2026-07 effective-date rules as of 2026-09-01 (standard cut-off 15:30 CET, repair SLA 3 hours, AML review score 65 in force; recall window 15 business days eff. 2027-01-01 not yet in force) and all Mermaid flowcharts match the corpus accurately."
 }
